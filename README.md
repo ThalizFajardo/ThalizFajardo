@@ -1,66 +1,87 @@
-<h1>Hi there, I'm Thalíz 🌻🧡</h1>
-<p>
-I'm a frontend-focused developer with experience leading high-impact digital projects and coordinating technical teams. I'm passionate about building functional, automated, and scalable solutions—especially when they solve real business challenges.
+<h1 align="center">Hi there, I'm Thalíz 🌻🧡</h1>
 
-I enjoy collaborating with multidisciplinary teams, leading with technical vision, and bringing structure and efficiency through development. Currently, I’m expanding my skill set toward full stack development to increase my technical impact and autonomy when creating solutions.
-
+<p align="center">
+Frontend Developer with Fullstack foundations — focused on building modern, functional and scalable web applications.
 </p>
 
 ---
 
-### 🚀 About Me
+## 🚀 About Me
 
-I'm a frontend developer with experience in:
+I'm a frontend-focused developer experienced in:
 
-- HTML5, CSS3, JavaScript
-- Bootstrap, SASS
-- WordPress (Elementor, plugin management, basic PHP tweaks)
-- HubSpot (CRM, workflows, web integration)
+- **ReactJS, JavaScript (ES6+), TypeScript**
+- **HTML5, CSS3, TailwindCSS, SASS, Bootstrap**
+- **Git & GitHub**
+- **WordPress (Elementor)**
+- **HubSpot CRM integrations**
 
-Always learning, building, and dreaming in code ☕✨
+And I’m actively consolidating my backend skills with:
+
+- **Node.js**
+- **Express**
+- **PostgreSQL**
+- **TypeORM**
+
+I enjoy creating clean interfaces, connecting them with real APIs, and understanding how every feature works from the frontend all the way to the database.
+
+Always learning, building, and sharpening my problem-solving skills ☕✨
 
 ---
 
-### 🌱 Currently working on:
+## 🌱 Currently Working On
 
-- Deepening my JavaScript logic and problem-solving skills  
-- Strengthening React and TypeScript for frontend development  
-- Building my professional portfolio from scratch  
-- Learning Node.js and PostgreSQL for backend integration  
-- Becoming full stack very soon! 🚀
+- Strengthening **React + TypeScript** architecture  
+- Improving **JavaScript logic** and algorithms  
+- Building **fullstack CRUD projects**  
+- Creating APIs with **Node, Express, PostgreSQL**  
+- Documenting and structuring clean backend code  
+- Preparing a new professional portfolio  
+- Becoming fully **Fullstack Developer** 🚀  
 
 ---
 
-### 🧠 Technologies  
+## 🧠 Tech Stack
 
-**Core Stack:**  
+### **Frontend**
 <p align="left">
   <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/SASS-CC6699?style=flat&logo=sass&logoColor=white" />
   <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
 </p>
 
-**Currently learning:**  
+### **Backend**
 <p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeORM-FE0902?style=flat&logo=typeorm&logoColor=white" />
+</p>
+
+### **Currently Learning**
+<p align="left">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_S3-EFAE00?style=flat&logo=amazonaws&logoColor=black" />
+  <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat&logo=amazonaws&logoColor=white" />
+</p>
+
+### **Other Tools**
+<p align="left">
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white" />
+  <img src="https://img.shields.io/badge/HubSpot-FF7A59?style=flat&logo=hubspot&logoColor=white" />
 </p>
 
 ---
 
-### 🌐 Connect with me:
+## 🌐 Connect with Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/thal%C3%ADz-fajardo-00026a244/)
 - 🌐 [Portfolio](https://portfoliotmfd.netlify.app/)
 
 ---
 
-> _"I don’t dream of being someone, I dream of building something that inspires."_
+<p align="center"><i>"I don’t dream of being someone — I dream of building something that inspires."</i></p>
